@@ -1,0 +1,89 @@
+:host {
+
+    // Configuración del fondo con un degradado profesional estilo SaaS/Dashboard
+    ion-content {
+        --background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+
+        // Centrar la tarjeta en pantalla
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+    }
+}
+
+// Estructura de la Tarjeta Principal
+ion-card {
+    max-width: 420px;
+    width: 90%;
+    margin: auto;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.4),
+        0 0 0 1px rgba(255, 255, 255, 0.1);
+    padding: 20px 12px;
+
+    ion-card-header {
+        text-align: center;
+        padding-bottom: 16px;
+
+        ion-card-title {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: #0f172a;
+            letter-spacing: -0.5px;
+        }
+    }
+
+    ion-card-content {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+
+        // Entradas de texto estilizadas
+        ion-item {
+            --background: #f8fafc;
+            --border-color: #e2e8f0;
+            --border-radius: 12px;
+            --highlight-color-focused: #2563eb;
+            --padding-start: 14px;
+
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            font-size: 0.95rem;
+            transition: all 0.2s ease;
+
+            &.item-has-focus {
+                border-color: #2563eb;
+                box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+            }
+        }
+
+        // Botón principal "Ingresar"
+        ion-button {
+            --border-radius: 12px;
+            --background: #2563eb;
+            --background-hover: #1d4ed8;
+            --background-activated: #1e40af;
+            --box-shadow: 0 8px 20px -4px rgba(37, 99, 235, 0.4);
+
+            font-weight: 700;
+            font-size: 1rem;
+            height: 52px;
+            margin-top: 12px;
+            text-transform: none;
+            letter-spacing: 0.3px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+            &:hover {
+                transform: translateY(-2px);
+                --box-shadow: 0 12px 24px -4px rgba(37, 99, 235, 0.5);
+            }
+
+            &:active {
+                transform: translateY(0);
+            }
+        }
+    }
+}
